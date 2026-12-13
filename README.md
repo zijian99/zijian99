@@ -29,6 +29,10 @@ Here are some ideas to get you started:
   <b>Note:</b> Top languages is only a metric of the languages my public code consists of and doesn't reflect experience or skill level.
 </p>
 
+FYP:
+1. Digital Makeup
+    - [Websitre](https://fyp-digital-makeup.vercel.app/)
+
 Side Project:
 1. Resume Analyzer Website
      - [Frontend with Mock Data only](https://resume-analyzer-demo.vercel.app/)
