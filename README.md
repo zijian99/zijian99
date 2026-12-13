@@ -31,7 +31,7 @@ Here are some ideas to get you started:
 
 FYP:
 1. Digital Makeup
-    - [Websitre](https://fyp-digital-makeup.vercel.app/)
+    - [Website](https://fyp-digital-makeup.vercel.app/)
 
 Side Project:
 1. Resume Analyzer Website
